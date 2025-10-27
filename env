@@ -1,0 +1,65 @@
+# ========================================
+# Farcaster Daily Mind - Environment Variables
+# ========================================
+
+# -------------------------------
+# Supabase Configuration
+# -------------------------------
+NEXT_PUBLIC_SUPABASE_URL=https://tnhvywtazubqifphfoqi.supabase.co
+NEXT_PUBLIC_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRuaHZ5d3RhenVicWlmcGhmb3FpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjE1NzI4MTAsImV4cCI6MjA3NzE0ODgxMH0.K5vUxibH-HusNfu9LL1iKKHp-rr_vF3bKIhKkJrhXxY
+
+# -------------------------------
+# Smart Contract Addresses (Base Testnet)
+# -------------------------------
+NEXT_PUBLIC_TOKEN_CONTRACT_ADDRESS=0x...
+NEXT_PUBLIC_BADGE_CONTRACT_ADDRESS=0x...
+NEXT_PUBLIC_CHAIN_ID=84532
+
+# -------------------------------
+# Base Network RPC
+# -------------------------------
+NEXT_PUBLIC_BASE_RPC_URL=https://sepolia.base.org
+BASE_TESTNET_RPC_URL=https://sepolia.base.org
+BASE_MAINNET_RPC_URL=https://mainnet.base.org
+
+# -------------------------------
+# Wallet Configuration (Backend Only)
+# -------------------------------
+PRIVATE_KEY=c2eaf54e1c25565c92162f77d8618aae9d1981e749e9dfc90f5311d96e7edbd8
+ADMIN_WALLET_ADDRESS=0x5488dF463a43051A192294B2629e4C9e2536dB90
+
+# -------------------------------
+# Basescan API (for contract verification)
+# -------------------------------
+BASESCAN_API_KEY=JIJZSCKQXCKVT5TEG296UDEW67N4I2TFSS
+
+# -------------------------------
+# OnchainKit Configuration
+# -------------------------------
+NEXT_PUBLIC_ONCHAINKIT_API_KEY=6jImDx06GG4FzS5YXMPzeD/xLd0h+/3nVRueP+bufrf8E76WZQLRmv4Sj3wK5yP1kcc6d+cLlOfo7ly4jrlTdQ==
+
+# -------------------------------
+# Farcaster Configuration
+# -------------------------------
+NEXT_PUBLIC_FARCASTER_APP_NAME=Farcaster Daily Mind
+NEXT_PUBLIC_FARCASTER_APP_URL=https://dailymind.xyz
+
+# -------------------------------
+# App Configuration
+# -------------------------------
+NEXT_PUBLIC_APP_NAME=Farcaster Daily Mind
+NEXT_PUBLIC_APP_URL=https://dailymind.xyz
+NEXT_PUBLIC_APP_DESCRIPTION=Solve daily puzzles. Earn tokens & NFTs.
+
+# -------------------------------
+# Feature Flags
+# -------------------------------
+NEXT_PUBLIC_ENABLE_REWARDS=true
+NEXT_PUBLIC_ENABLE_LEADERBOARD=true
+NEXT_PUBLIC_ENABLE_ACHIEVEMENTS=true
+NEXT_PUBLIC_ENABLE_REFERRALS=true
+
+# -------------------------------
+# Production Settings
+# -------------------------------
+NODE_ENV=production
